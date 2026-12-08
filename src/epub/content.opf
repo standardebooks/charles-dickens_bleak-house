@@ -31,27 +31,27 @@
 		<dc:title id="title">Bleak House</dc:title>
 		<meta property="file-as" refines="#title">Bleak House</meta>
 		<dc:subject id="subject-1">London (England)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Inheritance and succession--Fiction</dc:subject>
-		<dc:subject id="subject-3">Young women--Fiction</dc:subject>
-		<dc:subject id="subject-4">Domestic fiction</dc:subject>
-		<dc:subject id="subject-5">Bildungsromans</dc:subject>
-		<dc:subject id="subject-6">Guardian and ward--Fiction</dc:subject>
-		<dc:subject id="subject-7">Illegitimate children--Fiction</dc:subject>
-		<dc:subject id="subject-8">Legal stories</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008106611</meta>
+		<dc:subject id="subject-2">Inheritance and succession--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008104235</meta>
+		<dc:subject id="subject-3">Young women--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008114026</meta>
+		<dc:subject id="subject-4">Domestic fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh86004353</meta>
+		<dc:subject id="subject-5">Bildungsromans</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2003003087</meta>
+		<dc:subject id="subject-6">Guardian and ward--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008105063</meta>
+		<dc:subject id="subject-7">Illegitimate children--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008104232</meta>
+		<dc:subject id="subject-8">Legal stories</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh85075764</meta>
 		<meta property="schema:genre">Fiction</meta>
